@@ -1,4 +1,4 @@
-- Implementar a leitura de dados
-- Implementar os TAD's Elevador e Servidor
+X Implementar a leitura de dados
+X Implementar os TAD's Elevador e Servidor
 - Implementar o algoritmo guloso
 - Implementar o algoritmo de programação dinâmica
