@@ -1,8 +1,8 @@
 #include <iostream>
 #include <vector>
 
-#include "../include/Elevador.hpp"
 #include "../include/Servidor.hpp"
+#include "../include/Viagem.hpp"
 
 int main(void) {
 	//Declaração variáveis que recebem os valores de entrada
@@ -10,10 +10,6 @@ int main(void) {
 
 	//Leitura primeira linha
 	std::cin >> numServidores >> capacidadeElevador;
-
-	//Declara os objetos de Elevador
-	Elevador elevadorGuloso(capacidadeElevador);
-	Elevador elevadorPD(capacidadeElevador);
 	
 	//Declara o vetor de Servidor
 	std::vector<Servidor> vServ;
